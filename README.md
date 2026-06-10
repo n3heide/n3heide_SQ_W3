@@ -1,7 +1,5 @@
 # Week 3 Example 2: The Insane Fighting Blob Game
 
-## What This Example Demonstrates
-
 ## Setup and Interaction Instructions
 
 To run the sketch locally, open `index.html` in Google Chrome using Live Server.
@@ -35,14 +33,14 @@ The console will show any errors in your sketch.
 
 ## Assets
 
-| File Source                                 |
-| ------------------------------------------- | ------------------------------------------------------ |
-| `assets/sounds/punch_1.wav` – `punch_9.wav` | Punch SFX —OpenGameArtorg                              |
-| `assets/sounds/win.wav`                     | listener4me, Win Sound Effect — OpenGameArt.org        |
-| `assets/sounds/background.mp3`              | Matthew Pablo, Space Dimensions — OpenGameArt.org      |
-| `assets/sounds/tunes.mp3`                   | Ikoliks, Ride The Rush — Artlist.io                    |
-| `assets/sounds/powerUp.wav`                 | unrealsfx, Powerful Game - Power Up — Artlist.io       |
-| `assets/sounds/shortJump.wav`               | Artlist Original, Pixel Game - Short Jump — Artlist.io |
+| File                                            | Source                                                 |
+| ----------------------------------------------- | ------------------------------------------------------ |
+| `assets/sounds/punch_1.wav` – `punch_9.wav` [5] | Punch SFX —OpenGameArtorg                              |
+| `assets/sounds/win.wav` [3]                     | listener4me, Win Sound Effect — OpenGameArt.org        |
+| `assets/sounds/background.mp3` [4]              | Matthew Pablo, Space Dimensions — OpenGameArt.org      |
+| `assets/sounds/tunes.mp3` [2]                   | Ikoliks, Ride The Rush — Artlist.io                    |
+| `assets/sounds/powerUp.wav` [6]                 | unrealsfx, Powerful Game - Power Up — Artlist.io       |
+| `assets/sounds/shortJump.wav` [1]               | Artlist Original, Pixel Game - Short Jump — Artlist.io |
 
 ## References
 
